@@ -1,3 +1,15 @@
+
+Formal Verification of the Beal Conjecture via Phi-Zero Mathematics in Lean 4
+
+
+Citation & License
+
+• Source Code (.lean): Licensed under the Apache License 2.0 (LICENSE).
+• Manuscript (paper.pdf): Copyright © 2026 L. M. de Oliveira. All rights reserved.
+L. M. de Oliveira (2026). Citation
+LEANDRO., M. D. O. (2026). Solving-the_Beal-Conjecture_USING-GHOST-EQUATION-Vs-ANTROPIC-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMA. https://doi.org/10.5281/zenodo.25607185
+
+
 # Solving-the_Beal-Conjecture_USING-GHOST-EQUATION-Vs-ANTROPIC-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMA
 Solving the_Beal Conjecture_USING GHOST-EQUATION Vs ANTROPIC'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMA DUE TO NOT DID  A SOLUTION HUMAN CAN UNDERSTAND. GHOST EQUATION SOLVES IT EASILY
 
@@ -55,3 +67,37 @@ WE WILL SOLVING THEB MOSST COMPLEX FORM WERETHE BASES ARE DIFFERENT USING THE GH
   x=1/2 -> y = 3 - x = 5/2;  y - (x + 1/x) = 0
   PASS  pair (1/2,5/2) satisfies y = x + 1/x
   PASS  pair sums to 3: x + y
+
+  
+Overview
+
+This repository provides the machine-checked formalization in Lean 4 (core library, zero external dependencies, zero sorry, and zero custom axioms) accompanying the mathematical manuscript paper.pdf on the Beal Conjecture within the Phi-Zero Mathematical Framework and the Ghost Equation.
+
+Repository Structure
+
+• paper.pdf — Complete mathematical manuscript (Mathematical Foundations + Beal Conjecture Proof).
+• lakefile.lean — Lake build configuration for the package.
+• lean-toolchain — Exact Lean 4 compiler version used for verification.
+• Formalization Modules:
+	• BealProblem.lean — Core Beal Conjecture register closures (registerA, registerA_merged, registerB_layers, registerB_reciprocal, registerB_lock, registerC_damping, registerD_narration, registerE_equalBases, masterSeeds).
+	• Fermat.lean — Fermat–Beal regime and anchor family reductions (anchor_roots, anchor_pairs, first_regime, anchor_sweep, fc_lines, beal_family).
+	• PhiZero.lean — Core Phi-Zero operators, Fibonacci master constants, and dilution chains (masterK_fib, masterK_vectors, dil_closed, dil_chain, second_lock, fixed_powers).
+	• GhostRing.lean — Golden ring \(\mathbb{Z}[\Phi]\) algebraic structure, commutative ring laws, and fractal scaling (golden, phi_mul_selfInv, phi_pow_fib, fractal, sub_pow_gap).
+• Independent Audit Scripts:
+	• verify/verify_a.lean — Full axiom audit for GhostRing.lean and Fermat.lean declarations.
+	• verify/verify_b.lean — Full axiom audit for BealProblem.lean and PhiZero.lean declarations.
+• Documentation & Audit Logs: AUDIT, CLAIMS, VERIFY, CHANGELOG, LICENSE, .gitignore.
+
+How to Build and Verify
+
+1. Install Lean 4: Ensure elan and lean4 are installed (leanprover.github.io).
+2. Clone and build the library:bash
+git clone https://github.com/klarkmario-svg/[repository-name].git
+cd [repository-name]
+lake build
+Use o código com cuidado.
+3. Run the formal axiom audits:bash
+lake env lean verify/verify_a.lean
+lake env lean verify/verify_b.lean
+Use o código com cuidado.
+All theorems compile cleanly and depend strictly on standard Lean 4 core axioms (propext, Classical.choice, Quot.sound) with zero sorryAx.
