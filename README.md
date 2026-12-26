@@ -12,8 +12,74 @@ LEANDRO., M. D. O. (2026). Solving-the_Beal-Conjecture_USING-GHOST-EQUATION-Vs-A
 
 # Solving-the_Beal-Conjecture_USING-GHOST-EQUATION-Vs-ANTROPIC-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMA
 Solving the_Beal Conjecture_USING GHOST-EQUATION Vs ANTROPIC'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMA DUE TO NOT DID  A SOLUTION HUMAN CAN UNDERSTAND. GHOST EQUATION SOLVES IT EASILY
-
-"GHOD EQUATION  discovery" is a linear search that emerges from an opportunity.
+****The Four FORMAL Solutions of the Beal Conjecture ****
+Observing the system well, the Beal front carries four solution routes — and the four deliver one and the same
+structure. The first is the solution by the inclusion of x: the reinclusion of the term, which merges the bases into a
+single variable. The second is the solution by the numerical dilution: the descent of the number into layers of Φ,
+with the reciprocal side closing exactly. The third is the solution by the fractal: the fractal promotion, where each
+exponent adds a Fibonacci layer and each layer reproduces the structure of the whole. The fourth — the one that
+appears when the system is observed well — is carried by the infinite Ghost Formula itself, the roof that closes the
+other three routes in one coefficient. The four routes are not four texts: they are four readings of one line, the Ghost
+Equation, and each one is verified at its own layer, in exact arithmetic and in the kernel. This part states the four
+routes side by side, with the exact closing of each one, the executable anchor and the source; Table 4 registers the
+four in one view.
+9.1 The first solution: the inclusion of x
+The first solution is the reinclusion — the inclusion of the term x. In x + y = B one reinserts the y, transforming it
+into x: x + (x + 1/x) = B, that is, 2x2 − Bx + 1 = 0. For B = 3 the discriminant is 1 and the roots are exact: x′ = 1
+(with y = 2) and x″ = 1/2 (with y = 5/2), and on both pairs the reinserted value x + 1/x reproduces the y of the pair
+with zero residue (register A; battery block A, 4 PASS; Lean: Fermat.anchor_roots, Fermat.anchor_pairs). Theorem
+2.1 proves the uniqueness of the anchor: the reinclusion closes exactly in rationals only at B = 3 — the
+factorizations of 8 into two positive factors of the same parity are only 2 × 4, whence B − m = 2 and B + m = 4. The
+inclusion reaches the bases themselves (register E): with y = x + 1/x the two bases merge into the one variable x; the
+identity Φ − 1 = 1/Φ lets the exponent descend without ever leaving the phi format; and when the bases are
+different, all of them are transformed to the same base — the problem becomes the problem of one base.
+9.2 The second solution: the numerical dilution
+The second solution is the numerical dilution. The infinite reciprocal dilution of the phantom weights closes
+exactly: Σk=0
+∞ Φ−k = Φ2 = Φ + 1, and Σk=1
+∞ Φ−k = Φ (Theorem 6.1, with the exact truncations Σk=0
+n Φ−k = Φ2 −
+Φ1−n in Z[Φ]; battery B4, n = 0..12; Lean: PhiZero.dil_closed). The dilution descends into the exponents (register
+B): every layer Φ−n = ±(F(n)·Φ − F(n+1)) stays in the phi format, the reciprocal of the reciprocal returns the
+number, and the descending sum closes at the second lock Σn≥2 Φ−n = 1 — verified exactly against the closed form
+1 − Φ−200 for the partial sum of 200 terms (battery block B, 10 PASS; Lean: BealProblem.registerB_layers,
+PhiZero.second_lock). In the dilution reading, the direct side is energy and the reciprocal side is mass: the
+reciprocal dilution closes at Φ2, the mirror of the seed.
+SOLVING THE BEAL CONJECTURE (FLT) - UPDATED EDITION GHOST EQUATION SERIES
+Ghost Equation Series · The Phi-Zero System 9
+9.3 The third solution: the fractal
+The third solution is the fractal. The fractal promotion (register C) generates the layers: each exponent adds a
+Fibonacci layer, Φn = F(n)·Φ + F(n−1), and each layer is the sum of the two before, Φn+1 = Φn + Φn−1 — Φ2 = Φ +
+1, Φ3 = 2Φ + 1, Φ4 = 3Φ + 2, Φ6 = 8Φ + 5, verified term by term in the exact battery (block C, 21 PASS; Lean:
+GhostRing.phi_pow_fib, GhostRing.fractal, general). The Notebook of Demonstrations proves the fractal nature of
+the agent (Demonstrations No. 8 and No. 33): Φ is self-recursive like a fractal of floating dimensions — each part
+reproduces the whole — and the fractal equality of all numbers is resolved as identification between depths of the
+same fractal. Applied to the front, the reading is direct: each layer of the dilution reproduces the structure of the
+whole, so that the varied exponents x, y, z of Ax + By = Cz are different floors of the same line — in a fractal
+reading, the difficult is the simple seen at another depth.
+9.4 The fourth solution: the infinite Ghost Formula
+The fourth solution is carried by the infinite Ghost Formula. The infinite line Sn(x) = x + (x + 1/x) + xΦ + ··· + xΦn
+= Kn·x + 1/x carries the master coefficient in exact closed form, Kn = (Fn+2 − 1)Φ + (Fn+1 + 1) = Φn+2 − Φ + 1
+(Theorem 5.2; K3 = (4, 4), K4 = (7, 6), K12 = (376, 234); battery B5, n = 1..12; Lean: PhiZero.masterK_fib,
+PhiZero.masterK_vectors). The renormalization closes the infinite: Sn(x)/Kn → x — the infinite opening, divided
+by its own golden mass, returns the seed — and the renormalized universal quadratic converges to x2 = 0, the
+double root at the trivial anchor (Theorem 5.3). The infinite formula is the roof of the other three routes: the
+reinclusion builds the floors, the dilution weighs them, the fractal repeats them in scale — and the formula closes
+the whole construction in one coefficient.
+9.5 The original statement, satisfied
+The original statement of the front — “If Ax + By = Cz, where A, B, C, x, y, and z are positive integers with x, y, z >
+2, then A, B, and C have a common prime factor” — is answered element by element by the four routes together.
+Table 5 registers the mapping: the varied exponents meet the registers of the descent (the exponents are floors of
+the same line); the common prime factor is the shared containment module, with the three sides closing inside it;
+the equal-exponent core carries the reading of Wiles, cited intact; the unique-variable test carries the universal
+quadratic and the anchor B = 3; and the executable demand carries the batteries and the Lean package. The four
+routes close in the same statute: the mechanisms are verified in exact arithmetic and in the kernel, and the readings
+are carried by declaration under the coexistence rule — nothing of the established mathematics is touched, and
+falsifiability is named (Part 14).
+  
+-------------------------------------------------------
+HOW GHOST EQUATIN WORKS
+"GHOST EQUATION  discovery" is a linear search that emerges from an opportunity.
 
 If you have a discovery involving two or more terms, you need a system of equations to solve it. For example:
 x + y = a; x + y + z = c;
@@ -67,8 +133,8 @@ WE WILL SOLVING THEB MOSST COMPLEX FORM WERETHE BASES ARE DIFFERENT USING THE GH
   x=1/2 -> y = 3 - x = 5/2;  y - (x + 1/x) = 0
   PASS  pair (1/2,5/2) satisfies y = x + 1/x
   PASS  pair sums to 3: x + y
+=========================================================================
 
-  
 Overview
 
 This repository provides the machine-checked formalization in Lean 4 (core library, zero external dependencies, zero sorry, and zero custom axioms) accompanying the mathematical manuscript paper.pdf on the Beal Conjecture within the Phi-Zero Mathematical Framework and the Ghost Equation.
